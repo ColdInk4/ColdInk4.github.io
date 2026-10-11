@@ -1,45 +1,89 @@
 ---
 permalink: /
-title: "👋 Hi there! I am Jiepeng Jin"
-excerpt: "ZJU CS | Incoming Ph.D. | Exploring First-Principles AI & Constructive Intelligence."
+
+title: "👋 Hi there! I'm Jiepeng Jin"
+
+excerpt: "Ph.D. student at Zhejiang University, learning language models from first principles and exploring AI systems."
+
 author_profile: true
-redirect_from: 
+
+redirect_from:
   - /about/
   - /about.html
 ---
 
-I am a fourth-year undergraduate student at **Zhejiang University (ZJU)**, majoring in **Computer Science & Technology** and minoring in ACEE (Advanced Class of Engineering Education) at the **Chu Kochen Honors College**. 
+I'm Jiepeng Jin (金杰鹏), a direct-entry Ph.D. student in Computer Science at **Zhejiang University (ZJU)**.
 
-Starting from Fall 2026, I will continue my journey as a **Direct Ph.D. student at ZJU CS**.
+I studied Computer Science & Technology at ZJU from 2022 to 2026, with a minor in ACEE (Advanced Class of Engineering Education) at Chu Kochen Honors College.
 
-Currently, I am taking my first steps into the world of **First-Principles AI**. While I am still refining my specific research direction, I am particularly interested in building autonomous and grounded intelligence from the ground up.
+I'm currently rebuilding my understanding of language models from the fundamentals. I'm working through **Stanford's CS336: Language Modeling from Scratch**, implementing core components and running small-scale training experiments to better understand how the pieces fit together.
 
-### The "Restart"
-For a long time, I was following a predefined "correct track," easily securing high scores through imitation. However, a deep disillusionment gradually grew within me: I began to feel that much of contemporary AI research can resemble "playing with LEGO blocks"—iteratively patching models and chasing benchmarks without sufficiently understanding the underlying mechanisms.
+My research interests are still taking shape. I'm particularly interested in understanding how intelligent systems work, how hardware and systems constraints shape their capabilities, and how we might move from using existing models toward constructing better ones.
 
-Recently, I decided to press the **"Restart"** button. I am no longer content with being an imitator or a passive navigator. To put this shift into practice, I am currently working through **Stanford University's CS336 (Language Modeling from Scratch)** to better understand how complex systems are built from first principles. Inspired by the research philosophy of **Yang Xu**, I aim not only to interpret existing systems, but to construct new ones.
+## Current Interests
 
-### Research Taste: What I Avoid
-I have developed a clearer “compass” for the type of research I tend to avoid:
-* **Unscalable Toy-Model Analysis**: I am cautious about post-hoc analyses on small models that lack the capacity to *scale up*. In the era of scaling laws, conclusions drawn from toy models may not reliably generalize to the frontier of large-scale systems.
-* **Agentic "Harness" Wrapping**: I am less interested in approaches that primarily wrap black-box models with tool-calling loops. While sometimes useful, this style of work can risk creating an illusion of progress without advancing core understanding. I am more interested in building the underlying systems themselves—**the engine rather than the wrapper**.
+- **Language Models from First Principles**: Understanding tokenization, Transformer architectures, optimization, and training dynamics through implementation and experiments.
+- **AI Systems and Performance**: Learning how GPU execution, memory, computation, and system design affect the efficiency of modern AI systems. I'm still building my foundations in this area.
+- **Autonomous Intelligence**: In the longer term, I'm curious about how AI systems could identify worthwhile problems, learn from real feedback, and improve beyond tasks whose objectives are fully specified in advance.
 
-### Mission & Philosophy
-* **Evolution through Correction**: "The earlier you correct a mistake, the better. No matter how high the cost seems today, it is the lowest price you will ever pay." 
-* **Beyond Work, Towards Value**: I aim to pursue long-term, intrinsically meaningful directions and create value through original and sustained contributions.
-* **Win-Win Leadership**: I value growing together with others—building meaningful collaborations and achieving shared progress.
-* **Stay Hungry**: "When your dreams are big enough, you remain humble and hungry."
+These are directions I'm exploring rather than a settled research agenda. For now, I want to understand the mechanisms behind existing systems well enough to reason about how they could be improved.
 
-### Let's Connect
-I'm always open to interesting conversations, potential collaborations, or simply connecting with new people.
-* **X (Twitter)**: [@ColdInk4](https://x.com/ColdInk4) — where I share my learning progress and thoughts  
-* **Email**: [jiepenglab@gmail.com](mailto:jiepenglab@gmail.com)
+## The "Restart"
 
-### News
-* **[2026.04]** Initiated my "Restart" and launched this academic homepage  
-* **[2025.12]** Admitted to the Direct Ph.D. program at ZJU CS  
+For a long time, I followed a fairly conventional academic path. I was good at learning established material and achieving good results, but I gradually became less satisfied with research when I could describe what a method did without really understanding why it worked.
 
-### Education
-* **Ph.D. in Computer Science**, Zhejiang University (ZJU CS), 2026 - 2031 (Expected)  
-* **B.E. in Computer Science & Technology**, Zhejiang University (ZJU CS), 2022 - 2026 (Expected)  
-  * *Minor in ACEE, Chu Kochen Honors College*
+The question that stayed with me was: **Can understanding a system help us construct a better one?**
+
+Reading Xu Yang's writing about moving from understanding intelligence toward constructing intelligence helped me articulate this interest. I decided to press the "Restart" button and rebuild my foundations, starting with language models.
+
+That is why I began working through CS336, studying the components of a language model and trying to connect mathematical definitions, implementations, and experimental results.
+
+I'm still at an early stage. I have a lot to learn, and getting code to run is only the beginning. I want to develop the ability to explain mechanisms, design meaningful experiments, question my own assumptions, and gradually find problems worth pursuing over the long term.
+
+For me, Restart is an ongoing change in how I learn and do research.
+
+## Selected Work & Notes
+
+### CS336: Language Modeling from Scratch
+
+I'm working through the CS336 assignments to understand how a Transformer language model is implemented and trained. My current work focuses on the basics, including tokenization, model components, optimization, and small-scale training experiments.
+
+I use the implementation and write-ups to connect theory with code and to record what I have learned and what I still don't understand. The work is ongoing.
+
+- [CS336 Assignments — Restart](https://github.com/ColdInk4/CS336-Assignments-restart)
+
+### LLM Notes
+
+A personal knowledge base on large language models, covering tokenization, model architectures, GPU programming, distributed training, inference systems, scaling laws, and related topics.
+
+The notes synthesize public learning resources, including Datawhale's DIY-LLM materials and Stanford CS336, alongside papers, technical reports, and engineering documentation. I maintain source references and update the notes as I verify details and deepen my understanding.
+
+- [LLM Notes on GitHub](https://github.com/ColdInk4/llm-notes)
+
+### Personal Learning Notes
+
+I built and maintained a public website for course notes and learning experiences during my undergraduate studies. The idea was simple: organize what I had learned so that the notes could remain useful beyond my own coursework and help other students learn more efficiently.
+
+- [note.jiepeng.tech](https://note.jiepeng.tech)
+- [Notebook source code](https://github.com/JiepengLab/notebook)
+
+## How I Try to Work
+
+- **Understand the mechanism**: Go beyond observing that something works; try to understand why.
+- **Make claims checkable**: Keep track of sources, assumptions, experiments, and results.
+- **Correct mistakes early**: Treat failed experiments and revised beliefs as part of the learning process.
+- **Share what I learn**: Turn useful notes and experience into resources that others can inspect, reuse, and improve.
+
+## Let's Connect
+
+I'm open to thoughtful conversations, technical collaboration, and meeting people who enjoy exploring difficult problems.
+
+- **GitHub**: [ColdInk4](https://github.com/ColdInk4)
+- **X (Twitter)**: [@ColdInk4](https://x.com/ColdInk4)
+- **Email**: [jiepenglab@gmail.com](mailto:jiepenglab@gmail.com)
+
+## Education
+
+- **Ph.D. in Computer Science**, Zhejiang University (ZJU CS), 2026–2031 (expected)
+- **B.E. in Computer Science & Technology**, Zhejiang University (ZJU CS), 2022–2026
+  - Minor in ACEE, Chu Kochen Honors College
