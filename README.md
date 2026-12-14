@@ -23,4 +23,8 @@ bundle exec jekyll serve --livereload
 
 Open [localhost:4000](http://localhost:4000/). To check a production build, run `bundle exec jekyll build` followed by `node _checks/site.mjs` with Node 18 or newer. The check accepts a custom output directory as an optional argument.
 
-GitHub Pages builds Jekyll from the root of `master`. Keep `CNAME` and the production URL in `_config.yml` aligned.
+## Publishing
+
+Every push to `master` runs [Publish website](.github/workflows/pages.yml). The workflow builds with GitHub Pages’ Jekyll image, checks the generated site with `node _checks/site.mjs`, and deploys only if the checks pass. You can also run it manually from the Actions tab.
+
+In **Settings → Pages**, keep **Source** set to **GitHub Actions**. Keep the custom domain, `CNAME`, and the production URL in `_config.yml` aligned.
