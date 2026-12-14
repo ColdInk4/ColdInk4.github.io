@@ -1,15 +1,26 @@
-# 👋 Hi there! I'm Jiepeng Jin
+# ColdInk · Jiepeng Jin 金杰鹏
 
-Welcome to my personal repository. I am an incoming **Direct Ph.D. student** and a current undergraduate at the College of Computer Science and Technology, **Zhejiang University (ZJU)**.
+[Personal website](https://jiepeng.tech/) · [CV](https://jiepeng.tech/cv/) · [Restart](https://jiepeng.tech/restart/)
 
-## 🌐 Personal Website
-You can find my research interests, publications, and CV at:
-### 👉 [https://ColdInk4.github.io](https://ColdInk4.github.io)
+I’m a computer science Ph.D. student at Zhejiang University. I study how code agents use feedback to repair GPU kernels and how to train language models efficiently.
 
----
-*Built with Jekyll & the Academic Pages template.*
+## Editing
 
-<!-- 
-Self-memo for local preview:
-bundle exec jekyll serve -l
--->
+- `index.html` contains the introduction and selected work. Edit the detailed experiments in `work.html`.
+- `notes.html` uses the chapter links in `_data/chapters.yml`.
+- `cv.html` contains the research statement and download link. Edit `_includes/resume.html` for the remaining sections and replace `files/CV_Jiepeng_Jin.pdf` when revising the PDF.
+- `_includes/story.html` contains the personal essay. Keep the English and Chinese versions together.
+- `_layouts/ink.html` reads the menu from `_data/navigation.yml`. Each entry opens a separate page. Artwork, locally served fonts, styles and browser behavior live in `ink/`. Font credits and licenses are in `ink/fonts/`.
+
+## Preview
+
+Use Ruby and Bundler from the repository root.
+
+```sh
+bundle install
+bundle exec jekyll serve --livereload
+```
+
+Open [localhost:4000](http://localhost:4000/). To check a production build, run `bundle exec jekyll build` followed by `node _checks/site.mjs` with Node 18 or newer. The check accepts a custom output directory as an optional argument.
+
+GitHub Pages builds Jekyll from the root of `master`. Keep `CNAME` and the production URL in `_config.yml` aligned.

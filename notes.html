@@ -1,0 +1,31 @@
+---
+layout: ink
+kind: notes
+title: Notes — Jiepeng Jin
+title_zh: 学习笔记 — 金杰鹏
+description: Chinese-language reading notes on language models, training and GPU programming, plus undergraduate course notes from Zhejiang University.
+permalink: /notes/
+---
+<div class="wrap collection shelf">
+  <h1><span lang="en">Notes</span><span lang="zh">学习笔记</span></h1>
+  <section>
+    <h2><span lang="en">Language models</span><span lang="zh">大语言模型</span></h2>
+    <p lang="en">My notes in Chinese, based on Datawhale’s DIY-LLM, Stanford CS336, research papers and engineering documentation. Each chapter opens on GitHub.</p>
+    <p lang="zh">这份笔记从整理 Datawhale 的 DIY-LLM 开始，后来陆续补进了 CS336、论文和工程文档里的内容。点击章节可在 GitHub 上阅读。</p>
+    <ol class="chapters">
+      {% for chapter in site.data.chapters %}
+      <li><a href="{{ chapter.url | escape }}"><span class="ordinal" aria-hidden="true">{{ forloop.index | prepend: '0' | slice: -2, 2 }}</span><span lang="en">{{ chapter.en }}</span><span lang="zh">{{ chapter.zh }}</span><svg aria-hidden="true"><use href="#external"/></svg></a></li>
+      {% endfor %}
+    </ol>
+    <a class="text-link" href="https://github.com/ColdInk4/llm-notes"><span lang="en">Full notebook on GitHub</span><span lang="zh">完整笔记仓库</span><svg><use href="#external"/></svg></a>
+  </section>
+  <section>
+    <h2><span lang="en">My ZJU notebook</span><span lang="zh">浙大课程笔记</span></h2>
+    <p lang="en">Course notes and things I wish I’d known as an undergraduate at Zhejiang University.</p>
+    <p lang="zh">本科时整理的课程笔记，也记下了一些希望当时有人告诉我的经验。</p>
+    <div class="links refs">
+      <a href="https://note.jiepeng.tech/"><span lang="en">Read the notebook</span><span lang="zh">阅读课程笔记</span><svg><use href="#external"/></svg></a>
+      <a href="https://github.com/JiepengLab/notebook"><span lang="en">Source</span><span lang="zh">源码</span><svg><use href="#external"/></svg></a>
+    </div>
+  </section>
+</div>

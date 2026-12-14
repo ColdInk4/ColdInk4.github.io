@@ -1,0 +1,84 @@
+---
+layout: ink
+kind: home
+title: Jiepeng Jin · 金杰鹏 — Language Models and AI Systems
+title_zh: 金杰鹏 · Jiepeng Jin — 语言模型与 AI 系统
+description: Jiepeng Jin is a Ph.D. student at Zhejiang University studying code agents, GPU kernels and distributed language model training.
+---
+<div class="hero">
+  <img class="lake print" src="/ink/lake.webp" alt="" width="1840" height="1080" fetchpriority="high">
+  <div class="wrap">
+    <div class="intro">
+      <h1>Jiepeng Jin <img class="signature" src="/ink/name.png" width="244" height="72" alt="金杰鹏"></h1>
+      <div lang="en">
+        <p>I’m a Ph.D. student in Computer Science at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> in Hangzhou, China.</p>
+        <p>I study how <strong>code agents</strong> learn from feedback and how to train <strong>language models</strong> efficiently on GPUs.</p>
+      </div>
+      <div lang="zh">
+        <p>我是金杰鹏，<a href="https://www.zju.edu.cn/">浙江大学</a>计算机科学与技术学院直博生，目前在杭州。</p>
+        <p>我关心<strong>代码智能体</strong>怎样从程序运行的反馈中修正错误，也在从零实现<strong>语言模型</strong>，研究如何让多张 GPU 更高效地协同训练。</p>
+      </div>
+      <div class="links socials">
+        <a href="mailto:jiepenglab@gmail.com"><svg><use href="#mail"/></svg><span lang="en">Email</span><span lang="zh">邮箱</span></a>
+        <a href="https://github.com/ColdInk4"><svg><use href="#github"/></svg>GitHub</a>
+        <a href="https://x.com/ColdInk4" aria-label="X / Twitter"><svg><use href="#twitter"/></svg><span lang="en">Twitter</span><span lang="zh">推特</span></a>
+        <a href="/cv/"><svg><use href="#file"/></svg><span lang="en">CV</span><span lang="zh">简历</span></a>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="wrap">
+  <section class="block">
+    <h2 class="section-title"><a href="/work/"><span lang="en">Selected Work</span><span lang="zh">研究与项目</span><svg><use href="#right"/></svg></a></h2>
+    <article class="project">
+      <img class="diagram print" src="/ink/kernel.webp" alt="" width="600" height="382">
+      <div>
+        <div class="project-head">
+          <h3><span lang="en">A Code Agent for GPU Kernel Repair</span><span lang="zh">用代码智能体生成与修复 GPU 内核</span></h3>
+          <time datetime="2025-09">2025 – 2026</time>
+        </div>
+        <p lang="en">Which feedback helps an agent fix CUDA code? On 20 fixed KernelBench Level 2 tasks, structured diagnostics raised the pass rate from <b>30% to 80%</b> and cut model calls from 65 to 47.</p>
+        <p lang="zh">怎样的反馈能帮智能体修好 CUDA 代码？在 KernelBench Level 2 固定的 20 道题上，结构化诊断把通过率从 <b>30% 提高到 80%</b>，模型调用从 65 次降至 47 次。</p>
+        <a class="text-link" href="/work/"><span lang="en">Experiment details</span><span lang="zh">实验细节</span><svg><use href="#right"/></svg></a>
+      </div>
+    </article>
+    <article class="project">
+      <img class="diagram print" src="/ink/training.webp" alt="" width="600" height="382">
+      <div>
+        <div class="project-head">
+          <h3><span lang="en">Language Modeling from Scratch</span><span lang="zh">从零实现语言模型与分布式训练</span></h3>
+          <time datetime="2026-09"><span lang="en">2026 – present</span><span lang="zh">2026 至今</span></time>
+        </div>
+        <p lang="en">I’m working through Stanford’s CS336 independently, from a byte-level tokenizer to distributed training. On two A100s, overlapping communication with backpropagation cut median step time by <b>2.65%</b> for a 3.4B model.</p>
+        <p lang="zh">我跟着斯坦福 CS336 自学，从字节级分词器一路实现到分布式训练。在两张 A100 上训练 34 亿参数的模型时，让通信与反向计算重叠，单步耗时中位数降低了 <b>2.65%</b>。</p>
+        <div class="links refs">
+          <a href="https://github.com/ColdInk4/CS336-Assignments-restart"><span lang="en">Code</span><span lang="zh">代码</span><svg><use href="#external"/></svg></a>
+          <a href="https://github.com/ColdInk4/CS336-Assignments-restart/blob/main/assignment1-basics/writeup/main.pdf"><span lang="en">Assignment 1 write-up</span><span lang="zh">第一次作业报告</span><svg><use href="#external"/></svg></a>
+        </div>
+      </div>
+    </article>
+  </section>
+  <section class="block">
+    <h2 class="section-title"><a href="/notes/"><span lang="en">Notes</span><span lang="zh">学习笔记</span><svg><use href="#right"/></svg></a></h2>
+    <a class="note" href="/notes/">
+      <div><h3><span lang="en">LLM Notes</span><span lang="zh">大语言模型笔记</span></h3>
+      <p lang="en">Fourteen chapters in Chinese on tokenization, GPU programming, training and inference.</p>
+      <p lang="zh">从分词、GPU 编程到训练与推理，共十四章。笔记里保留了论文、课程和工程文档的出处。</p></div>
+      <svg><use href="#right"/></svg>
+    </a>
+    <a class="note" href="https://note.jiepeng.tech/">
+      <div><h3><span lang="en">My ZJU Notebook</span><span lang="zh">浙大课程笔记</span></h3>
+      <p lang="en">Course notes and things I wish I’d known as an undergraduate at Zhejiang University.</p>
+      <p lang="zh">本科时整理的课程笔记，也记下了一些希望当时有人告诉我的经验。</p></div>
+      <svg><use href="#external"/></svg>
+    </a>
+  </section>
+  <aside class="restart-teaser">
+    <img src="/ink/profile.webp" width="108" height="108" loading="lazy" alt="Jiepeng Jin">
+    <div>
+      <p lang="en">How do I get started and stick with it long enough to find out what I really want to do?</p>
+      <p lang="zh">我该从哪儿开始？怎么坚持下去，慢慢找到自己真正想做的事？</p>
+      <a class="text-link" href="/restart/"><span lang="en">Why I pressed “Restart”</span><span lang="zh">我为什么按下「重启」</span><svg><use href="#right"/></svg></a>
+    </div>
+  </aside>
+</div>

@@ -1,0 +1,142 @@
+<div lang="en">
+  <section>
+    <h2>Research and projects</h2>
+    <article>
+      <h3>Code agent for GPU kernel generation and repair</h3>
+      <time datetime="2025-09">Sep 2025 – Jun 2026</time>
+      <p>I built an agent that submits CUDA kernels through tool calls, runs static checks, compiles the code and tests its output and speed against PyTorch. To guide repairs, the agent reports the first relevant compiler error or the difference in output, along with operator order, tensor shapes and memory layouts from the PyTorch reference.</p>
+      <p>I compared five feedback strategies on a fixed set of 20 KernelBench Level 2 tasks, with up to four candidates per task. Replacing failure and action labels with structured diagnostics raised the pass rate from <strong>30% to 80%</strong> and reduced total model calls from <strong>65 to 47</strong>. Eight solutions matched or beat PyTorch in eager mode.</p>
+    </article>
+    <article>
+      <h3>Language modeling and distributed training from scratch</h3>
+      <time datetime="2026-09">Sep 2026 – present</time>
+      <p>I implemented byte-level BPE, a Transformer, cross-entropy loss and a training loop with AdamW in Python and PyTorch. I also wrote a Triton forward kernel for FlashAttention-2 and added weight prefetching to mixed-precision FSDP.</p>
+      <p>I used gradient hooks to overlap DDP communication with backpropagation and verified the overlap in Nsight Systems. When training a 3.4B-parameter model on two A100 GPUs, median gradient synchronization wait fell from <strong>100.73 ms to 3.22 ms</strong>. Median time per training step fell by <strong>2.65%</strong>.</p>
+    </article>
+  </section>
+  <section>
+    <h2>Education</h2>
+    <article>
+      <h3>Direct-entry Ph.D. in Computer Science</h3>
+      <time datetime="2026-09">Sep 2026 – 2031 (expected)</time>
+      <p>Zhejiang University, Hangzhou, China</p>
+    </article>
+    <article>
+      <h3>B.E. in Computer Science and Technology</h3>
+      <time datetime="2022-09">Sep 2022 – Jun 2026</time>
+      <p>Zhejiang University. GPA <strong>4.08/4.30</strong>. Ranked first for graduate admission by recommendation.</p>
+      <p>Selected coursework included Fundamentals of Data Structures (98), Topics in C Programming (97), Mathematical Analysis (95), Linear Algebra (95) and Information Theory (94).</p>
+      <p>I minored in the Advanced Class for Engineering Education (ACEE) at Chu Kochen Honors College, a program for about 50 students per year. Courses included Introduction to Engineering, Information Theory and Mathematical Modeling.</p>
+    </article>
+  </section>
+  <section>
+    <h2>Industry experience</h2>
+    <article>
+      <h3>Software engineering intern · AI agents and full stack</h3>
+      <time datetime="2025-10">Oct 2025 – Apr 2026</time>
+      <p>At Hangzhou Tongjian Baixiao Technology Co., Ltd., I used Python and Java to develop AI agent workflows, backend services and full-stack features for production applications.</p>
+    </article>
+  </section>
+  <section id="honors">
+    <h2>Honors and scholarships</h2>
+    <ul>
+      <li><time datetime="2025">2025</time> Outstanding Graduate, Zhejiang University</li>
+      <li><time datetime="2024">2024</time> Junsheng Foundation Scholarship for interdisciplinary innovation (about 10 recipients per year at Zhejiang University)</li>
+      <li><time datetime="2024">2024</time> Academic Excellence Award, Zhejiang University (two consecutive academic years, 2022–23 and 2023–24)</li>
+      <li><time datetime="2023">2023</time> First Prize, 15th National College Mathematics Competition (Zhejiang, Non-Math A)</li>
+      <li><time datetime="2023">2023</time> First-Class Undergraduate Scholarship, Zhejiang University (top 3%)</li>
+    </ul>
+    <details>
+      <summary>Other university honors<svg><use href="#right"/></svg></summary>
+      <ul>
+        <li><time datetime="2024">2024</time> Third-Class Undergraduate Scholarship, Zhejiang University</li>
+        <li><time datetime="2023">2023</time> Outstanding Student, Zhejiang University</li>
+        <li><time datetime="2023">2023</time> Innovation and Entrepreneurship Award, Zhejiang University</li>
+      </ul>
+    </details>
+    <h3>Team competitions</h3>
+    <ul>
+      <li><time datetime="2024">2024</time> <strong>Bronze</strong>, Zhejiang Provincial Student Innovation Competition. Our team developed a grading system using a large language model.</li>
+      <li><time datetime="2023">2023</time> <strong>Zhejiang University champions and national finalists</strong>, 2nd KPMG ESG Case Competition.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Skills and languages</h2>
+    <ul>
+      <li><strong>Programming</strong> Python, C/C++, Java</li>
+      <li><strong>AI and systems</strong> PyTorch, Triton, CUDA, Nsight Systems</li>
+      <li><strong>English</strong> CET-6 (528), technical reading and writing</li>
+    </ul>
+  </section>
+</div>
+<div lang="zh">
+  <section>
+    <h2>研究与项目</h2>
+    <article>
+      <h3>GPU 内核生成与自动修复智能体</h3>
+      <time datetime="2025-09">2025 年 9 月至 2026 年 6 月</time>
+      <p>我开发了一个代码智能体，让模型通过工具调用提交 CUDA 内核，再依次执行静态检查、编译、数值验证和性能测试。编译失败时，智能体返回首条关键报错。数值不符时，它返回输出差异，并从 PyTorch 参考实现中提取算子顺序、张量形状和内存布局，帮助模型定位并修复错误。</p>
+      <p>我在 KernelBench Level 2 的固定 20 题上对比了 5 种反馈策略，每题最多生成 4 个候选。将错误类型和动作标签换成结构化诊断后，通过率从 <strong>30% 提升至 80%</strong>，模型调用总数从 <strong>65 次降至 47 次</strong>。其中 8 题的解法达到或超过了 PyTorch 在 eager 模式下的速度。</p>
+    </article>
+    <article>
+      <h3>从零实现语言模型与分布式训练</h3>
+      <time datetime="2026-09">2026 年 9 月至今</time>
+      <p>我用 Python 和 PyTorch 实现了字节级 BPE 分词器、Transformer、交叉熵损失、AdamW 优化器和训练流程，还用 Triton 编写了 FlashAttention-2 前向内核，为混合精度 FSDP 实现了权重预取。</p>
+      <p>我用梯度钩子让 DDP 通信与反向计算重叠，并用 Nsight Systems 验证了这一点。在两张 A100 上训练 34 亿参数的模型时，梯度同步等待时间中位数从 <strong>100.73 ms 降至 3.22 ms</strong>，单步耗时中位数降低了 <strong>2.65%</strong>。</p>
+    </article>
+  </section>
+  <section>
+    <h2>教育经历</h2>
+    <article>
+      <h3>浙江大学 · 计算机科学与技术直博生</h3>
+      <time datetime="2026-09">2026 年 9 月至 2031 年（预计）</time>
+      <p>计算机科学与技术学院，杭州</p>
+    </article>
+    <article>
+      <h3>浙江大学 · 计算机科学与技术本科</h3>
+      <time datetime="2022-09">2022 年 9 月至 2026 年 6 月</time>
+      <p>计算机科学与技术学院。本科 GPA <strong>4.08/4.30</strong>，推免综合排名第 1。</p>
+      <p>核心课程包括数据结构基础（98）、C 程序设计专题（97）、数学分析（95）、线性代数（95）和信息理论（94）。</p>
+      <p>辅修竺可桢学院工程教育高级班（ACEE），每年约 50 人，修读工程导论、信息理论、数学建模等课程。</p>
+    </article>
+  </section>
+  <section>
+    <h2>实习经历</h2>
+    <article>
+      <h3>杭州通见百晓科技有限公司 · 全栈与 AI Agent 开发实习生</h3>
+      <time datetime="2025-10">2025 年 10 月至 2026 年 4 月</time>
+      <p>我用 Python 和 Java 开发 AI Agent 工作流，参与生产环境中业务系统的前端和后端开发。</p>
+    </article>
+  </section>
+  <section id="honors-zh">
+    <h2>荣誉与奖学金</h2>
+    <ul>
+      <li><time datetime="2025">2025</time> 浙江大学优秀毕业生（校级）</li>
+      <li><time datetime="2024">2024</time> 浚生基金奖学金（浙江大学交叉学科创新人才，每年约 10 人）</li>
+      <li><time datetime="2024">2024</time> 浙江大学学业优秀标兵（2022–2023、2023–2024 连续两学年）</li>
+      <li><time datetime="2023">2023</time> 第十五届全国大学生数学竞赛一等奖（浙江赛区，非数学 A 类）</li>
+      <li><time datetime="2023">2023</time> 浙江大学一等奖学金（前 3%）</li>
+    </ul>
+    <details>
+      <summary>其他校内荣誉<svg><use href="#right"/></svg></summary>
+      <ul>
+        <li><time datetime="2024">2024</time> 浙江大学三等奖学金</li>
+        <li><time datetime="2023">2023</time> 浙江大学优秀学生</li>
+        <li><time datetime="2023">2023</time> 浙江大学创新创业标兵</li>
+      </ul>
+    </details>
+    <h3>团队竞赛</h3>
+    <ul>
+      <li><time datetime="2024">2024</time> 浙江省国际大学生创新大赛<strong>铜奖</strong>，参赛项目为「基于大模型的智能阅卷系统设计与开发」。</li>
+      <li><time datetime="2023">2023</time> 第二届毕马威 ESG 案例分析大赛<strong>浙江大学赛区冠军</strong>，晋级全国总决赛。</li>
+    </ul>
+  </section>
+  <section>
+    <h2>技能与语言</h2>
+    <ul>
+      <li><strong>编程语言</strong> Python、C/C++、Java</li>
+      <li><strong>人工智能与系统</strong> PyTorch、Triton、CUDA、Nsight Systems</li>
+      <li><strong>英语</strong> CET-6（528），具备英文技术文献阅读与写作能力</li>
+    </ul>
+  </section>
+</div>

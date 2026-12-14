@@ -1,0 +1,61 @@
+---
+layout: ink
+kind: work
+title: Research & Projects — Jiepeng Jin
+title_zh: 研究与项目 — 金杰鹏
+description: Experiments with diagnostic feedback for CUDA code agents and communication overlap in distributed Transformer training.
+permalink: /work/
+---
+<div class="wrap collection">
+  <h1><span lang="en">Research &amp; Projects</span><span lang="zh">研究与项目</span></h1>
+  <article class="study">
+    <div class="study-art">
+      <img class="print" src="/ink/kernel.webp" width="600" height="382" alt="">
+      <time datetime="2025-09">2025.09 – 2026.06</time>
+    </div>
+    <div>
+      <h2><span lang="en">How much feedback does a code agent need?</span><span lang="zh">修好一个 GPU 内核，智能体需要哪些反馈？</span></h2>
+      <div lang="en">
+        <p>I built an agent that writes CUDA kernels and checks them against a PyTorch reference. When a kernel fails, what should the agent see before its next attempt?</p>
+        <p>I compared five feedback strategies on the same 20 KernelBench Level 2 tasks, with up to four candidates per task. The baseline gave the agent a failure category and a suggested action. I tried giving it the first relevant compiler error, the numerical difference between outputs, or the layout of the reference tensors.</p>
+      </div>
+      <div lang="zh">
+        <p>我做了一个能写 CUDA 内核的智能体，用 PyTorch 的参考实现检验结果。代码出错后，给它看什么，才有助于下一次修正？</p>
+        <p>我在 KernelBench Level 2 中固定选了 20 道题，对比了五种反馈策略，每题最多生成四个候选内核。基线只提供错误类别和建议动作。我试着根据出错的环节，给出首条关键编译报错、输出的数值差异或参考张量的内存布局。</p>
+      </div>
+      <dl class="results">
+        <div><dt><span lang="en">Pass rate</span><span lang="zh">任务通过率</span></dt><dd>30% → 80%</dd></div>
+        <div><dt><span lang="en">Total model calls</span><span lang="zh">模型调用总次数</span></dt><dd>65 → 47</dd></div>
+      </dl>
+      <p lang="en">With structured feedback, 16 kernels passed verification. Eight matched or beat PyTorch in eager mode.</p>
+      <p lang="zh">采用结构化反馈后，16 个内核通过验证，其中 8 个达到或超过了 PyTorch eager 模式的速度。</p>
+    </div>
+  </article>
+  <article class="study">
+    <div class="study-art">
+      <img class="print" src="/ink/training.webp" width="600" height="382" alt="">
+      <time datetime="2026-09"><span lang="en">2026.09 – present</span><span lang="zh">2026.09 至今</span></time>
+    </div>
+    <div>
+      <h2><span lang="en">Where does the time go in distributed training?</span><span lang="zh">多卡训练，<span class="phrase">时间花在了哪里？</span></span></h2>
+      <div lang="en">
+        <p>I’m working through Stanford’s CS336 independently. I built a byte-level BPE tokenizer, trained a Transformer with AdamW and wrote a forward kernel for FlashAttention-2 in Triton.</p>
+        <p>While training a 3.4B-parameter model on two A100 GPUs, I used gradient hooks to start synchronization as soon as gradients were ready. Nsight Systems showed that DDP communication overlapped with backpropagation.</p>
+      </div>
+      <div lang="zh">
+        <p>自学斯坦福 CS336 时，我从字节级 BPE 分词器写起，用 AdamW 训练 Transformer，还用 Triton 实现了 FlashAttention-2 的前向内核。</p>
+        <p>在两张 A100 上训练 34 亿参数的模型时，我用梯度钩子让算完的梯度先开始同步。从 Nsight Systems 的时间线上，可以看到 DDP 通信和剩下的反向计算同时进行。</p>
+      </div>
+      <dl class="results">
+        <div><dt><span lang="en">Median synchronization wait</span><span lang="zh">同步等待时间中位数</span></dt><dd>100.73 → 3.22 ms</dd></div>
+        <div><dt><span lang="en">Median step time</span><span lang="zh">单步耗时中位数</span></dt><dd>−2.65%</dd></div>
+      </dl>
+      <p lang="en">The wait nearly disappeared. The smaller change in step time shows how much of each step was still spent on other work.</p>
+      <p lang="zh">同步等待几乎消失了，整个训练步却只快了 2.65%。只看等待时间，很容易高估这次优化对训练速度的影响。</p>
+      <div class="links refs">
+        <a href="https://github.com/ColdInk4/CS336-Assignments-restart"><span lang="en">Code</span><span lang="zh">代码</span><svg><use href="#external"/></svg></a>
+        <a href="https://github.com/ColdInk4/CS336-Assignments-restart/blob/main/assignment1-basics/writeup/main.pdf"><span lang="en">Assignment 1 write-up</span><span lang="zh">第一次作业报告</span><svg><use href="#external"/></svg></a>
+      </div>
+    </div>
+  </article>
+</div>

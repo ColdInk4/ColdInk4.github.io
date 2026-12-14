@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | escape }}</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  {% if page.sitemap == false %}<meta name="robots" content="noindex">{% endif %}
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:image" content="{{ '/ink/social.jpg' | absolute_url }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:creator" content="@ColdInk4">
+  <link rel="icon" href="/ink/mark.png">
+  <link rel="preload" href="/ink/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/ink/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <script>
+    // Set preferences before the browser paints. With JS disabled, all links still work.
+    const root = document.documentElement;
+    const prefersDark = matchMedia('(prefers-color-scheme: dark)');
+    root.dataset.theme = prefersDark.matches ? 'dark' : 'light';
+    try {
+      if (localStorage.getItem('ink-lang') === 'zh') root.lang = 'zh';
+      const theme = localStorage.getItem('ink-theme');
+      if (theme === 'dark' || theme === 'light') root.dataset.theme = theme;
+    } catch {}
+    const requestedLang = new URLSearchParams(location.search).get('lang');
+    if (requestedLang === 'en' || requestedLang === 'zh') root.lang = requestedLang;
+    root.classList.add('js');
+  </script>
+  <link rel="stylesheet" href="/ink/site.css">
+  <script defer src="/ink/site.js"></script>
+</head>
+<body id="top" class="{{ page.kind }}" data-title-zh="{{ page.title_zh | escape }}">
+  <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="zh">跳到正文</span></a>
+  {% include symbols.html %}
+  <header class="mast">
+    <div class="wrap bar">
+      <a href="/" class="brand">
+        <img src="/ink/mark.png" width="46" height="46" alt="">ColdInk
+      </a>
+      <nav id="nav" aria-label="Navigation">
+        {% for item in site.data.navigation %}
+        <a href="{{ item.url }}"{% if page.url == item.url %} aria-current="page"{% endif %}><span lang="en">{{ item.en }}</span><span lang="zh">{{ item.zh }}</span></a>
+        {% endfor %}
+      </nav>
+      <div class="tools">
+        <button type="button" id="language" aria-label="切换为中文"><span lang="en">中</span><span lang="zh">EN</span></button>
+        <button type="button" id="theme" aria-label="Switch theme">
+          <svg class="dark-on"><use href="#moon"/></svg><svg class="light-on"><use href="#sun"/></svg>
+        </button>
+        <button type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <svg><use href="#bars"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+  <main id="main">{{ content }}</main>
+  <footer class="wrap foot">
+    <span>© {{ site.time | date: '%Y' }} Jiepeng Jin</span>
+    <a href="mailto:jiepenglab@gmail.com">jiepenglab@gmail.com</a>
+    <a class="backtop" href="#top"><span lang="en">Back to top</span><span lang="zh">回到顶部</span><svg><use href="#up"/></svg></a>
+  </footer>
+</body>
+</html>

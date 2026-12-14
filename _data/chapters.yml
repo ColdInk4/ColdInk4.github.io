@@ -1,0 +1,42 @@
+- en: Tokenizers
+  zh: 分词器
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter1/chapter1_分词器.md
+- en: PyTorch and resource accounting
+  zh: PyTorch 与资源核算
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter2/chapter2_pytorch与资源核算.md
+- en: Model architecture and training
+  zh: 语言模型架构和训练的技术细节
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter3/chapter3_语言模型架构和训练技术细节.md
+- en: Mixture of experts
+  zh: 混合专家模型
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter4/chapter4_混合专家模型.md
+- en: GPUs and optimization
+  zh: GPU 和 GPU 相关的优化
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter5/chapter5_GPU和GPU相关优化.md
+- en: High-performance GPU programming
+  zh: GPU 高性能编程
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter6/chapter6_GPU高性能编程.md
+- en: Distributed training
+  zh: 分布式训练
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter7/chapter7_分布式训练.md
+- en: Scaling laws
+  zh: 缩放定律（Scaling Laws）
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter8/chapter8_Scaling_Laws.md
+- en: Inference systems
+  zh: 推理系统
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter9/chapter9_推理系统.md
+- en: Data engineering
+  zh: 数据工程
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter10/chapter10_数据工程.md
+- en: Evaluation and benchmarking
+  zh: 评估与基准测试
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter11/chapter11_评估与基准测试.md
+- en: The LLM training pipeline
+  zh: 大模型的基本训练流程
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter12/chapter12_大模型基本训练流程.md
+- en: RL with verifiable rewards
+  zh: 可验证奖励的强化学习（RLVR）
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter13/chapter13_可验证奖励的强化学习.md
+- en: Multimodal models
+  zh: 多模态模型
+  url: https://github.com/ColdInk4/llm-notes/blob/main/docs/chapter14/chapter14_多模态模型.md
